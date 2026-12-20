@@ -1,1 +1,1 @@
-{"run":"50609061313","url":"https://adam-calendar-behavioral-lonely.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":14903,"ts":1797774705,"status":"running","err":"ValueError: Peer id invalid: -1004406622667","next":"","next_ts":0}
+{"run":"50609061313","url":"https://adam-calendar-behavioral-lonely.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":15207,"ts":1797775009,"status":"running","err":"ValueError: Peer id invalid: -1004406622667","next":"","next_ts":0}
